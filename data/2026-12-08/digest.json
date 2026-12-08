@@ -1,6 +1,17 @@
 {
   "podcasts": [
     {
+      "source": "The Joe Rogan Experience",
+      "title": "#2593 - Dave Stewart",
+      "link": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+      "published": "2026-12-08 18:00 UTC",
+      "ts": 1796752800,
+      "summary": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock & Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Award winner, Stewart has sold more than 100 million albums worldwide and co-wrote and produced the iconic hit \"Sweet Dreams (Are Made of This).\" His new album, \"The Way It Was Back Then,\" is available now. https://open.spotify.com/artist/7gcCQIlkkfbul5Mt0jBQkghttps://www.youtube.com/@DaveStewartOfficialthisisrare.comdavestewartent.com Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan. Electrolyte Breakthrough: No artificial sweeteners. Get 25% off at https://bioptimizers.com/rogan Great Coffee, Great Mission – Black Rifle Coffee is America’s Coffee. Visit blackriflecoffee.com/joerogan today to get 30% off your next order. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
       "source": "Moonshots with Peter Diamandis",
       "title": "AI vs. Encryption: Are We Entering the Post-Encryption Era? w/ Dave Friedberg | EP #319",
       "link": "https://traffic.megaphone.fm/DVVTS1825260612.mp3",
@@ -57,31 +68,20 @@
       "topics": [
         "AI"
       ]
-    },
-    {
-      "source": "The Joe Rogan Experience",
-      "title": "#2589 - Bobby Lee",
-      "link": "https://traffic.megaphone.fm/GLT5209042220.mp3",
-      "published": "2026-12-01 18:00 UTC",
-      "ts": 1796148000,
-      "summary": "Bobby Lee is a comedian and actor who hosts \"Bad Friends\" with Andrew Santino and \"TigerBelly\" with Khalyla Kuhn. His new special, \"Finally,\" is streaming on Hulu.www.hulu.com/movie/bobby-lee-finally www.youtube.com/@BadFriends www.youtube.com/tigerbelly www.thetigerbelly.com www.bobbylee.live Perplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan. Great Coffee, Great Mission – Black Rifle Coffee is America’s Coffee. Visit blackriflecoffee.com/joerogan today to get 30% off your next order. This episode is brought to you by Uber Eats. Get almost almost anything. Order now. https://ubereats.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "topics": [
-        "AI"
-      ]
     }
   ],
   "news": [
     {
-      "source": "Google News: Quantum",
-      "title": "A quantum CEO says AI gets 10,000 drug candidates down to 500, and his machines get them down to five",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcGlYU3AtRl9rSXhTc25JOHNUMi1rZG5kUHY0bzNIZ05oN3NCZ2xWUjJRcWEwWEZUNEw4Zm9iOE5qcGJic0FwTG9wQ0ZtemJFTndXdDFoRTVWYk9vNGY1UTl0MXl4cjV5dXNIdkxWNGk2S01keEZfcUx2Wk10M0MxZFlRWEZnaE03RmRZS0V3WXBrbVhPT3E4bWM3STdXQXFZMFZ5WkM2SWYwWTV1dy1yX3lKcTBpTXdsWFhxQ3ZZdE1wR1U?oc=5",
-      "published": "2026-12-08 00:11 UTC",
-      "ts": 1796688660,
-      "summary": "A quantum CEO says AI gets 10,000 drug candidates down to 500, and his machines get them down to five Fortune",
+      "source": "Google News: AI",
+      "title": "Elon Musk Says 10% Wealth Tax Would Hurt SpaceX Shares, Predicts Robots and Superintelligence Will Make M",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMUFlM3hzaEZMNktuZHN2TWF3TFdSaEpiNW9XV0ZWUi1VYUhoYWFndHdPZTJLa0FTUWdXemFGZlBNTGJaR3g5bzZCTVJWVUZ0TEttWV9GMVpaVlNvSzZ5NnI2TUtUenVVc2lsSkd2dzUyWVo2d0xJenhQdmo2eVRhUUhEQlZ4amluOFhxOFYtd0JRUmR1X2NPdTZ2Ums3a1h3U0JSeWF5M1FrLWZhNUZidndmbVh0MElNYzMyb21TTWhKaklPSjZmT1RIaW5URjA5R0VZWDhHT3hYdWdpb0Q5NjFBc0tlUGFmY0hVVXZrNHhOZ3FTYWs4clh1ei01WUZlTXlqZmVvNG5lWkpGOThQN1RudjNZazJCbkFR?oc=5",
+      "published": "2026-12-08 11:33 UTC",
+      "ts": 1796729629,
+      "summary": "Elon Musk Says 10% Wealth Tax Would Hurt SpaceX Shares, Predicts Robots and Superintelligence Will Make M Benzinga",
       "topics": [
         "AI",
-        "Biotech",
-        "Quantum"
+        "Superintelligence",
+        "Energy & Space"
       ]
     },
     {
@@ -99,39 +99,374 @@
     },
     {
       "source": "Google News: Quantum",
-      "title": "Japanese Firm NEC, QuEra Computing To Explore Quantum AI For Drug Discovery",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FWDhNQXJ4S3NQU01fR0c3RVdodTN6Z2V1M1YtankwVlhOTjRrMFpZZHRRUmF3SU1jZGEydWFfUGMyTUdtX21LT05xYzFjb09ObzQ1MldHNDdzcllmVVFJd2RYYThWZ2d6eXRzVjEwbnl0UnFiM1lRNFkyMA?oc=5",
-      "published": "2026-12-07 10:36 UTC",
-      "ts": 1796639779,
-      "summary": "Japanese Firm NEC, QuEra Computing To Explore Quantum AI For Drug Discovery Quantum Zeitgeist",
+      "title": "BlueQubit and RIKEN Achieve Quantum Advantage on Quantinuum's Helios using AI",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUIyd1lDWkhRYnVfeEEzcGZ2by0xRlNjRGZsY0U3NDRzYjAycmY4X1V1eGh2dkhrVVprTzRkUW8wOFFuZE1qZUdxT203RVFDV1pCV1BhVnNHczgwVkxlMzBscVVKMVNpRmxLRXRrQzNWTjQ4Sjk4T0J3LVM1Zy1fRy1QZHJ4bkk1c1IwNm11V2RPV2YtZXMySkp4UFNOd25kM0hTTWU3QWg?oc=5",
+      "published": "2026-12-08 21:14 UTC",
+      "ts": 1796764440,
+      "summary": "BlueQubit and RIKEN Achieve Quantum Advantage on Quantinuum's Helios using AI Yahoo Finance",
       "topics": [
         "AI",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "Google News: Longevity",
+      "title": "NASA's Perseverance Breaks Mars Distance Record as Curiosity Nears 5,112-Sol Longevity Mark",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGZIS3hQSk9mWERORVpkRC1TY3BqYVlITi1tOTQwNlMyaEpWY29RMEZJQUc0N1h1aHkyTW1FNXNOZUFkaDN6b3RSWnQweEt1T1lIZ1llZVBvRGl3b2pfRWJJUmxyMlBDSjIwbE1RSUJ5Um9yYWZmNTM3R3N4UzFnNklYdkxycExBQktSWjJUUlJmd2tLaGh2UzBmX1RDc2YxdUFJR01zMGxGMzhZTXpF?oc=5",
+      "published": "2026-12-08 20:27 UTC",
+      "ts": 1796761627,
+      "summary": "NASA's Perseverance Breaks Mars Distance Record as Curiosity Nears 5,112-Sol Longevity Mark MLQ.ai",
+      "topics": [
+        "AI",
+        "Longevity"
+      ]
+    },
+    {
+      "source": "Google News: Quantum",
+      "title": "Is the Market Overestimating Bitcoin's Quantum Risk? Claude AI Answers Anthony Pompliano",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWDNXd1BkMjAtVkxYY19LeGZVem1RZ3c4dzRQMDlXZk02UUoxem9xZzFaaWNTcl9CcmJuZWF1NXY5OWxUMk5lRDJ5RHpNS19rV0Zrb05obTdOaV9rVklybkh6NWI2YlZHSXNJZWlXeXprdy1VLVQwOFpVNjFJdWRtTjRDV0Ewb1k3aVphRE02VEhyMVZ2QkFhRm9QaXExUEpkQjJHejI3WU9ublppMG5OMmRnMi11OURwT1ZHSFV5ZXpWWWdDcnV1Z2JLWWlJcVREYzRzd0o3RkxvNHMyZ0E?oc=5",
+      "published": "2026-12-08 20:17 UTC",
+      "ts": 1796761020,
+      "summary": "Is the Market Overestimating Bitcoin's Quantum Risk? Claude AI Answers Anthony Pompliano 24/7 Wall St.",
+      "topics": [
+        "AI",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "Google News: Biotech",
+      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjhoMktnYllxeGNONFRyVEczd3pCYVk4d3VsbjlSSjlLemEwVkp6UVJsMDFqdzk0cVBDWDBPcm51aTNoUmE5Tms0RjRPQzVzVU5oa3BrM09wOWdNRXBGWDhza0VmUkxnNUFaOVN4cXFQR2RJZ0JyUmNWazJaVFlaUnloeWc5YllOZ1loLThSaEJFcVpFTWFqVWdWUjViRGhOeGZtVGhfR2dESGtUalI1NWhhMnM0UQ?oc=5",
+      "published": "2026-12-08 19:26 UTC",
+      "ts": 1796757979,
+      "summary": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It WSJ",
+      "topics": [
+        "AI",
+        "Biotech"
+      ]
+    },
+    {
+      "source": "Google News: Longevity",
+      "title": "Why longevity drugs will struggle with payers – and how to fix it",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXJPaWx6amw3c3U5OVZBeEhDZlh5dGNoRGlkZ1BCYTdUX0VWOHQ2LVJDSlhISjFMRXpyV3VmN1ppMC1HYkxCY0hlZ0dTMnhXVXR2WDFSUGVSOHkyM01JT2FTcVlxemYtbHIzelRob2x4dDhxd0t0SW9yY0IxLWRlZHlOWUhPYWZwYUFQdVZpejNCdHVadkw2WDJXSVA3N1E?oc=5",
+      "published": "2026-12-08 19:18 UTC",
+      "ts": 1796757525,
+      "summary": "Why longevity drugs will struggle with payers – and how to fix it Longevity.Technology",
+      "topics": [
+        "Biotech",
+        "Longevity"
+      ]
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzkxVENON3JoZElLZ1RRQndFY1Qwa1JRMHU3VHdnUkg5LTNBazF2Y3Nja05FclM0b2lOVU4xdnhKSEVVNWthYXlPbUlfbzZKVHQwMzlSeEpjSm5Pd3U0OVV0WFc5OGI5N05QT3dROTNOR0VOanpoanFYVWdObWhlWjBaWmk3enVhTVBpeDNOellsTWRSZlBrR0JPbFc?oc=5",
+      "published": "2026-12-08 19:06 UTC",
+      "ts": 1796756761,
+      "summary": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO Yahoo Finance",
+      "topics": [
+        "AI",
+        "Energy & Space"
+      ]
+    },
+    {
+      "source": "Google News: Biotech",
+      "title": "Christodoulides announces new investments in finance, AI and biotech",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSThIdk1rVUR1LVAtVGlOcXhqbk1DVTYzNFdfZllKcGNtRWRBemllRGs4V0xtbzFlbjdnRVBqZHV4cHlUd1VUdXNfUWR5X2tTaUY4QVFGTHp2SGk2RjFGR3JKTUdHTGJBOEVpVks5WHg2UU5LeXBNTHE1UGhNOHNpVzlZTG52bjVjNjVvSlNZa0Z4M3FqX2RvOGVfVXZzdFZfRFJIMQ?oc=5",
+      "published": "2026-12-08 19:02 UTC",
+      "ts": 1796756557,
+      "summary": "Christodoulides announces new investments in finance, AI and biotech Cyprus Mail",
+      "topics": [
+        "AI",
+        "Biotech"
+      ]
+    },
+    {
+      "source": "Google News: Quantum",
+      "title": "QuEra Computing Joins $40mn Wellcome Leap Program For Drug Metabolism",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95OFdGWHVMbGlfOVk5MlBSOWFnRkFaZy15aFJHZ1BCeV85SmlMcHRvV29NUUsxZ2Q0TDhLZEIxRjdGZWVnaDVNa1BGR1REMVRZY1AyWHRIdjgyemdfb1Q0UHBtVVBvcGM5VklhbVo0VDc2RExzQ2dTVQ?oc=5",
+      "published": "2026-12-08 18:56 UTC",
+      "ts": 1796756217,
+      "summary": "QuEra Computing Joins $40mn Wellcome Leap Program For Drug Metabolism Quantum Zeitgeist",
+      "topics": [
+        "Biotech",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "Google News: Biotech",
+      "title": "Korean biotech eyes hereditary obesity with RNA editing",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0xwLXFpd04tN2VTYXQzR3Z6OVIzSWc0X3BydXpfbG54RXJ4UjlqNjVQT3pOWWlOWk5GT1FQTGZ5blpRS0xQUHNoamhlUGNwWTZ3elVwT3pGUUxINEtidUNaLXBmWE9HeWh3SmczTlNiaVVEQmo3R1lUUlJGS180a29Xb0hGaFF2VVJwM20yRmJUVGZv?oc=5",
+      "published": "2026-12-08 18:41 UTC",
+      "ts": 1796755313,
+      "summary": "Korean biotech eyes hereditary obesity with RNA editing Longevity.Technology",
+      "topics": [
+        "Biotech",
+        "Longevity"
+      ]
+    },
+    {
+      "source": "The Quantum Insider",
+      "title": "QuEra Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Programme",
+      "link": "https://thequantuminsider.com/2026/12/08/quera-wellcome-leap-40-million-quantum-for-bio-2-programme/",
+      "published": "2026-12-08 18:17 UTC",
+      "ts": 1796753842,
+      "summary": "Insider Brief QuEra Computing has joined Wellcome Leap’s $40 million Quantum for Bio 2.0 programme as a quantum hardware partner, supporting research into how the human body metabolises medicines. The three-year programme will combine quantum and classical computing to improve predictions of drug metabolism, including which products enzymes produce and in what proportions. QuEra will […]",
+      "topics": [
+        "Biotech",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "Google News: AI",
+      "title": "A sensible guide to ‘evil AI’ and superintelligence – by the experts",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb1ZTdER0U2JyaWNpdW1PNzVWamNuSGxwbjM2SjhCTWF4S2FJbFpUQUg3Y3hOZ3FaenBwV2ZuX2hHX05RQVp2emVwMXYyNkN1WnAyRVd5ZUxwb1MzYml1NW5UQ1Z0M1RjeFJuOWtpM2xpZWczM2VsNl9ibFJQOVNGZU5ibw?oc=5",
+      "published": "2026-12-08 17:49 UTC",
+      "ts": 1796752177,
+      "summary": "A sensible guide to ‘evil AI’ and superintelligence – by the experts The i Paper",
+      "topics": [
+        "AI",
+        "Superintelligence"
+      ]
+    },
+    {
+      "source": "The Quantum Insider",
+      "title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+      "link": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+      "published": "2026-12-08 17:41 UTC",
+      "ts": 1796751705,
+      "summary": "Insider Brief QuEra Computing has released PPVM, an open-source, GPU-accelerated framework developed with NVIDIA to simulate digital twins of quantum processors. PPVM models quantum program execution, hardware noise, atom loss, reloading and classical decoding, with the research team using it to simulate a quantum error-correction routine on more than 1,400 physical qubits. The framework supports […]",
+      "topics": [
+        "AI",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "published": "2026-12-08 17:00 UTC",
+      "ts": 1796749200,
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+      "topics": [
+        "AI",
+        "Superintelligence"
+      ]
+    },
+    {
+      "source": "Google News: Quantum",
+      "title": "Wellcome Leap Launches $40M Quantum Computing Program to Help Design Safer and More Effective Drugs",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONnNBWkxhTVpnelBpN0FYQUhlLXpNeTdqUEVsa2VuVnZxcU5Hc0ZUSVlGV2xyQTJwOTJCaFRIaWpENmZpR1NrcEU0M25GdHRqS0FkYnJQblR0eU9NeWZHVjhCMFFtZ0Y0Y3h0NFZKeV9jZXJjdGExZlNHdkxFSFRDOEFkRGc2c1Btci1MR1NBMVNKaHR2MnZDRjJ3NTRBV1VWUE9obGIwSDBhZGNYRkM1eUllSHNsZlQzVGRtSEx3cHoyLV9qZ3UxTDNudWVEaDJZN2c?oc=5",
+      "published": "2026-12-08 14:43 UTC",
+      "ts": 1796741036,
+      "summary": "Wellcome Leap Launches $40M Quantum Computing Program to Help Design Safer and More Effective Drugs HPCwire",
+      "topics": [
+        "Biotech",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "Hacker News Best",
+      "title": "Ask HN: I'm burned out",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "published": "2026-12-08 14:25 UTC",
+      "ts": 1796739902,
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to creat…",
+      "topics": [
+        "AI",
+        "Superintelligence"
+      ]
+    },
+    {
+      "source": "The Quantum Insider",
+      "title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+      "link": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+      "published": "2026-12-08 14:09 UTC",
+      "ts": 1796738953,
+      "summary": "Insider Brief Wellcome Leap launched Quantum for Bio 2.0, a $40 million, three-year program that will use quantum and classical computing to predict how the body metabolizes drugs and inform drug design. The program will test its predictions against independent experiments and leading classical methods, and aims to cut the quantum computing resources needed for […]",
+      "topics": [
         "Biotech",
         "Quantum"
       ]
     },
     {
       "source": "Google News: Quantum",
-      "title": "AI, quantum computing advancements prompt urgent encryption upgrades",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeEFoaDE5eTIzQXAyS0JxblhKczVpYjAyZy1nSXJRWGx5SzU2RmJodjJfYWlta3VvOHVKY3NwLWFyNGMyaDhuSXNHbTR3NnlDMHpEbk4tLTR5aUNndUJqNTBQRWRPMkRlTHliVzNOakwwNENTV3BPbUU0X3NxdEFqbURpSHU5Z2tnNlZmV2NDNVA1WVVYWkl0RURWaw?oc=5",
-      "published": "2026-12-08 00:13 UTC",
-      "ts": 1796688838,
-      "summary": "AI, quantum computing advancements prompt urgent encryption upgrades Crypto Briefing",
+      "title": "QuEra Computing Publishes Open-Source Quantum Digital-Twin Framework, an Early Result of Multi-Year Research Collaboration with NVIDIA",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOekEzOFBYakROaWZ4SU4yMFlVSWM2UzU2N2R1b2U3c1pRNW4xVnhaOXU2NEpxUVNSN3dKaWhCbU1heS1UUEc5US1Ec0ZQazhJYVF6YUU2RHNTU19QcDJTUTZiQ0YxbVEwc0FmSUdrNUtNNEhjSEltcmJ1ZlVFM1NTQ3NSczFtMm1GUEFpLTBFZV9yZHhva1czOTRyWnZxSkxkRU52cE92MXZ5cld2YTlyamdESm1WYzRhM0ZOQkNWZ0NkOXFwaDl6Q2JTbWJUZ3dGb3ZINFlWRmZVTkRsb0RMNVRHanZDcDBGcV9tTmV3YXNZNzFCZ05nTi02blBRNm0xVmVibllOQW1sNklkVnRocGtDaWRnV25z?oc=5",
+      "published": "2026-12-08 14:00 UTC",
+      "ts": 1796738400,
+      "summary": "QuEra Computing Publishes Open-Source Quantum Digital-Twin Framework, an Early Result of Multi-Year Research Collaboration with NVIDIA PR Newswire",
       "topics": [
         "AI",
         "Quantum"
       ]
     },
     {
-      "source": "Google News: Quantum",
-      "title": "Broadband Breakfast on December 9, 2026 – Quantum Computing and AI",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjZRTGVzdXVyMXNsWGw5akVvdy03WjN0NklzRm16RjB2MHhSeXhEcTJIVG1iMUlWTUpKdFRydVBpOUxGQUtpM3NvelRoYVVrUkxyYVEyX2UteGVHTVJ0RGVrZ1p2TXBmT0JwaElRMGhtQWpvVzhwY1pUQWxKTndRMHpOekRubXhXdmNzRnlGUTlDNDREaUFlWmRMdw?oc=5",
-      "published": "2026-12-08 00:01 UTC",
-      "ts": 1796688112,
-      "summary": "Broadband Breakfast on December 9, 2026 – Quantum Computing and AI Broadband Breakfast",
+      "source": "The Quantum Insider",
+      "title": "Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon",
+      "link": "https://thequantuminsider.com/2026/12/08/beacon-photonics-raises-20-million-silicon-laser-technology/",
+      "published": "2026-12-08 13:34 UTC",
+      "ts": 1796736894,
+      "summary": "Insider Brief Beacon Photonics has emerged from stealth with $20 million in seed financing led by Playground Global, with participation from DCVC, to advance its silicon-based laser manufacturing platform. The company integrates rare-earth optical gain into silicon photonic circuits to develop compact laser systems for quantum computing, AI infrastructure and sensing. After three years of […]",
       "topics": [
         "AI",
         "Quantum"
+      ]
+    },
+    {
+      "source": "The Quantum Insider",
+      "title": "Quantum Machines Launches Quanta AI System for Autonomous Quantum Processor Calibration",
+      "link": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/",
+      "published": "2026-12-08 13:29 UTC",
+      "ts": 1796736546,
+      "summary": "Insider Brief Quantum Machines has launched Quanta, an agentic AI system integrated into its quantum control platform that autonomously calibrates previously unseen quantum processors. Early demonstrations at QM’s lab reported 99.9% median single-qubit fidelity and 98.7% two-qubit fidelity, with Quanta adapting its calibration workflow when steps fail. Quanta is running at the Illinois Quantum and […]",
+      "topics": [
+        "AI",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "Google News: Longevity",
+      "title": "Stem Cell Secreted Proteins Show Promise as Cell-Free Anti-Aging Skincare Agents, Review Finds",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNWJucEpYNVhEczNIcC1jdV91Q1g1US1tbktDODJ4SWVFUEVkdEJXa3Z4R3dVVW1sRmJUbXVGdDN2Rngwb19KdG1rdjRULVBOYy1TMDNhWlZwVUFjSzZtSmJPZG5lam5aMklRV2lHLWV2VFlPdVF1TGJ5WE1qdE5zU1Q3cVdWZ1UyN3NtRjJXWGRDMzhIS0NTV2MtRGdaWHZpdFduVW0wLXdNUHJsVGEtdzF4SFNscGtKekE?oc=5",
+      "published": "2026-12-08 13:13 UTC",
+      "ts": 1796735583,
+      "summary": "Stem Cell Secreted Proteins Show Promise as Cell-Free Anti-Aging Skincare Agents, Review Finds Bioengineer.org",
+      "topics": [
+        "Biotech",
+        "Longevity"
+      ]
+    },
+    {
+      "source": "Google News: Quantum",
+      "title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX0d2QmUwOVllTzJFU05PT2hXMHg2QjVhOG5qTGRyaFdOVWtoajEzLWcxeDdLTjZBMkk4MXlDYzYwOWttcUV4cE15VFpCd2ZYX2pGOVZEdlFxU2FuaE9OUWNMc3loOGlHeW5jVmthRkQyYTVld18wRGl4REp0ZlV6SVhNTWJFQVhDMUcybDNRdlBuUXVjVzZhdGhGcmdTSVFTV3VyZ184MDNvYVdNcXViRUx3Yk1zaV9PZnc3NXlSRE1wTzN1OV92bkVydjF3cWhTYUpuRGpCems?oc=5",
+      "published": "2026-12-08 13:00 UTC",
+      "ts": 1796734800,
+      "summary": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers SiliconANGLE",
+      "topics": [
+        "AI",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "Google News: Longevity",
+      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZnX0hHcWRPanNfM1ExYzZtTDZMcU9rcXp3NHRqRzVabUctdjFmTzlPOWRpdlk5ZDBlWW9BbEkxa2F1REZNMHNUS2R3bFdEM2x0LUZBS1N3Y3h3aXZ5QkFaT00tZ19RVzBma0lHb1JKWXA3dzNMUnBuT0VSeVliRVdVUGtHVzBBUmtuZ2dBNzJuZFJmeGVoSXZlemliekluRWp4SzJTSEJvZGJ5WGdvdS04V3FQckxnMnA1R3RobHJ0R05v?oc=5",
+      "published": "2026-12-08 12:59 UTC",
+      "ts": 1796734798,
+      "summary": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive The Decoder",
+      "topics": [
+        "AI",
+        "Longevity"
+      ]
+    },
+    {
+      "source": "The Quantum Insider",
+      "title": "Guest Post: What Can AI Actually Prove About a Quantum-Resistant Signature?",
+      "link": "https://thequantuminsider.com/2026/12/08/what-can-ai-actually-prove-about-quantum-resistant-signature/",
+      "published": "2026-12-08 12:43 UTC",
+      "ts": 1796733809,
+      "summary": "Guest Post by Javier Calderon Jr., CIO and Quantum Architect at Global Settlement Network If a bank told me it had used AI to prove the security of its new quantum-resistant signature scheme, I’d ask to see the theorem. Then I’d ask to see a payment. The theorem might give me excellent reasons to believe […]",
+      "topics": [
+        "AI",
+        "Quantum"
+      ]
+    },
+    {
+      "source": "ScienceDaily Tech",
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "published": "2026-12-08 12:30 UTC",
+      "ts": 1796733059,
+      "summary": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
+      "topics": [
+        "AI",
+        "Biotech"
+      ]
+    },
+    {
+      "source": "Google News: Biotech",
+      "title": "AI Biotech Gets $118 Million Aiming to Arrest Autoimmune Diseases",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVF9fRkZ4bUNtWXNFTzBlaE1YU1FRM2ltWW51ZG9MS0x4ZTZ3aFRNN3hKYldzWU5MUFlHc09nMUxXRXNCUFozRXZZb3hMZWZYT3ZqUUd6WEpDMTVlYXBfdHc4QVkwLUxzdlVJdTJqM0s5QXlSb1h3UXl5WGFfRndEVXlRcEhSdl9VWUZTaWc5N0hKWW10RWZNMU1LN2daXzFib2QwSHVZYjRpdTlWTUhJYlpNWQ?oc=5",
+      "published": "2026-12-08 12:08 UTC",
+      "ts": 1796731708,
+      "summary": "AI Biotech Gets $118 Million Aiming to Arrest Autoimmune Diseases WSJ",
+      "topics": [
+        "AI",
+        "Biotech"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "published": "2026-12-08 11:35 UTC",
+      "ts": 1796729734,
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
+      "topics": [
+        "AI",
+        "Energy & Space"
+      ]
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Caris Life Sciences Announces Launch of AFFECTai, a 1-Million Participant, 10-Year Study Using Caris Detect and Artificial Intelligence to Decode the Origins of Disease and Pave the Way to Personalize…",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOQU1oOE80a0ViSzduLWV6Vm9rWXA5Zm9yZHEzVllONXh0OWFFY1Q2bjNpUHZGQmxqejlIcHhocnNGc0VQU2pwWHFWZFlKQUlwLWJpSVE2b0N0c2RXVEpyb0ljbEtvN1RWeHVEa3hCSHhuT1NEbVF0NUNPaFNCWmxhS0F6Q1JOTVdRXzlKN2E5ajR2Y0hQSzhURVV2S1QxNy1RdlRtZE9UUmRKSEREanRuUllTa2xDTXdVOFpib0tyVnA1d2pqd250WHNWYlMzMlJ4VUlTSnpTSW4zYkhybHA3YTR1YTN0bzk4WVdXSEZzYlk1eVlKYTlqRVg3VHVqODh4SEJLVFRnUElVZkd6S1piaFp3TWQ1OWliRC1GVDFKTUhWRm90Unc2VmFBcEhwdDMwS0JHRFdKUDdOcTc1MmR1N0UtS2QwcWdUUnhWNjNSdENJVFRmQkRDcW1ZZlZZbGtQbTM2SlNvZEZwZmQ0QkFhdUtuNHNIbk5pNDZLdw?oc=5",
+      "published": "2026-12-08 11:00 UTC",
+      "ts": 1796727600,
+      "summary": "Caris Life Sciences Announces Launch of AFFECTai, a 1-Million Participant, 10-Year Study Using Caris Detect and Artificial Intelligence to Decode the Origins of Disease and Pave the Way to Personalized Vaccines PR Newswire",
+      "topics": [
+        "AI",
+        "Biotech"
+      ]
+    },
+    {
+      "source": "Google News: Longevity",
+      "title": "Italy plans €2.5B longevity hub; DBV gets peanut patch decision date; Boehringer joins €40.8M obesity and brain disorders project",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYlU1UWdNUThWUXBicGVOVV9FaWlYTlIxcmlkRVlUV0w2QUdoSG5qWHN2ckJDS3VoUzdOSk1vVnpTX08waC12Z0pLWlBvZUtnWWpQaXhWZ1ZwWnlISXZaWl9qam1jaERWaDJ1ZlR4Y3lva3hnUnoxbTdDZmM2Z3FWVTU2VDdLMU9JTTNzUlI2UnRCREdSbk94Q2lyZzVaOWNra29JWUJwOVBUZ0dlc1FVeE5jcUFkRDRtR2dZN1pyWWZoWnIzaE5CS29ESHRSaGVmdlRSdjBseEFDSXh4N0RCejduN1Z0ZDJxbjNucl9rUVlnTldGY0dVWGIwWGxacmZyYWNBWXNB?oc=5",
+      "published": "2026-12-08 10:12 UTC",
+      "ts": 1796724729,
+      "summary": "Italy plans €2.5B longevity hub; DBV gets peanut patch decision date; Boehringer joins €40.8M obesity and brain disorders project European Biotechnology Magazine",
+      "topics": [
+        "Biotech",
+        "Longevity"
+      ]
+    },
+    {
+      "source": "Google News: Biotech",
+      "title": "UAE Tech Chief Warns of Imminent AI Cybersecurity and Biotech Risks",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yOTU1WnB2eTRHSUdHSXNoS2RUaVdjZXpWRk52WXk3VnplVmVVWVdjNHhMTTZaMjJEZUgyQ09YVXZYeXh2ZG5vM1JXdEFDcFVfR2pqQVVJMA?oc=5",
+      "published": "2026-12-08 10:07 UTC",
+      "ts": 1796724427,
+      "summary": "UAE Tech Chief Warns of Imminent AI Cybersecurity and Biotech Risks OECD AI Policy Observatory",
+      "topics": [
+        "AI",
+        "Biotech"
+      ]
+    },
+    {
+      "source": "Google News: Longevity",
+      "title": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nMGlFczhReUp3MUxzNEJrMF9qYXNpX2EwSVktMGczaVptdUFmOERISHVWS1ZVWmZMRFdyRXFnV01KMVlRczRQY1hwTTNZeHBfcVk3a08zT1g0VmNjQ1dqQkx0SQ?oc=5",
+      "published": "2026-12-08 09:21 UTC",
+      "ts": 1796721665,
+      "summary": "Thailand’s Former Deputy PM ‘Surakiart Sathirathai’ Sees AI, Longevity and Green Investment Driving Growth kaohoon international",
+      "topics": [
+        "AI",
+        "Longevity"
+      ]
+    },
+    {
+      "source": "Google News: Biotech",
+      "title": "Seoul, Shanghai deepen ties with focus on AI, biotech",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55M2Q4dERDTm1iSGxXU2tLajRNdHE1TnUxSy1GVmZoNDZuR2VwM1N5d0JYSkJMRjhwSWw5SVZRUWgtQmFsREZVZDZFM0pzWXZjdWpXU1RPOA?oc=5",
+      "published": "2026-12-08 07:20 UTC",
+      "ts": 1796714422,
+      "summary": "Seoul, Shanghai deepen ties with focus on AI, biotech The Korea Herald",
+      "topics": [
+        "AI",
+        "Biotech"
       ]
     },
     {
@@ -147,615 +482,287 @@
       ]
     },
     {
-      "source": "Google News: Biotech",
-      "title": "UN chief warns Biological Weapons Convention is being tested ‘like never before’ amid AI, biotech advances",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWW0wZUtLVldVS3dYNjE4WVY1aG5paGd0TUhVcWFUZ0MyRDUyVGFKOHhJUk1qcHpXUjFzc2hCMFl4R01CeWtvbkRlQkpfX2pfTEdTMjhleWowbnFSOHIzeUFlcmI2QVNEQmJiSW0zeHdLMWg3a1Z2UVF5LXROb0QzRkVXWkRkMjVMLXBlZkxOOEpPVEtpRmxzSWx6OXFNQlpGbEZXeFhXZm9HVXAtcFN4YlQ5eTB4ak5kWVBVWHBKTWhJWnRMWW1STlRUendvZ0dJVDZhR0xmV0xhQQ?oc=5",
-      "published": "2026-12-07 21:36 UTC",
-      "ts": 1796679393,
-      "summary": "UN chief warns Biological Weapons Convention is being tested ‘like never before’ amid AI, biotech advances Anadolu Ajansı",
-      "topics": [
-        "AI",
-        "Biotech"
-      ]
-    },
-    {
-      "source": "Google News: Quantum",
-      "title": "Senate Appropriators Back DOE AI, Quantum, and Cybersecurity Investments",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZmhqS3BtUk9pN2JaOEpiUk1kVWxlWHN4QTh3MUNsNnJvZzBDMjYtMTZYZ0tNaTR6VnpFN1RlYXlONHA3cnBYNVI5SzlFQzdWck03SWZVa1Y1STBFcE16bV9ldGx5OUh1R3JNWW9IWjNoUm4wSzd1LUdVeFo4d25lQ2dRZUNMZ09OekV3YnIxT3BibkMwNndnNk9uQXZWLTZVQWdZTldtMDY?oc=5",
-      "published": "2026-12-07 21:11 UTC",
-      "ts": 1796677873,
-      "summary": "Senate Appropriators Back DOE AI, Quantum, and Cybersecurity Investments MeriTalk",
-      "topics": [
-        "AI",
-        "Quantum"
-      ]
-    },
-    {
-      "source": "Google News: AI",
-      "title": "As AI Reaches Superintelligence, FACTANKER Goes Global With the Ground Truth Models Lack",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVXQtNlJESWJNcHJuMS10cFFEMEJvUkRwQl9mWl9CMlp6S2hTUEpuSjRFQkdEN0k5d3ZQSXg1U1UyX1FqYTlBdXQ3QXVtVHdEbGFsQ1JhVER0ZXdXYUVuaUZFanRDZlhmLVpTZHU3dTJHTkF0MEZrZnJuV21OV1RiTjYxa01iMDM5aTFoWkpYVERIb0pZWllWZHplbi1zVmxuYlJBb2xfbEZUVWk4Qk02SDVxRzc5M0F3VHdXeVNwVFMzbTlXVDdnTW9VVnpsc28?oc=5",
-      "published": "2026-12-07 19:11 UTC",
-      "ts": 1796670660,
-      "summary": "As AI Reaches Superintelligence, FACTANKER Goes Global With the Ground Truth Models Lack EIN Presswire",
-      "topics": [
-        "AI",
-        "Superintelligence"
-      ]
-    },
-    {
-      "source": "Google News: Quantum",
-      "title": "How American Express is working with leading universities to shape the future of AI and quantum computing",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkh3M1BaeWJtUG05eGt2OWxPX0F0NHJwdWNIbGY0YUVJbmw3Zk9YX1NlM0hvaU1ES2RrS01jQVFLaWg2SC05M2pIX3h1UjdCWkhsWkYwXy1FZGJOaXhaZFBTcTRUT1hPZVZiVU1UVjhrUTlfak1jRFNRQWxHM1NlMGVZMTJzajlWT3VPZ181TkhFWm1PVGVROE9pek1DMlRjbndlbEpBZm5qQVpYT1hKUDliLWVVM0dGQzg4?oc=5",
-      "published": "2026-12-07 18:59 UTC",
-      "ts": 1796669958,
-      "summary": "How American Express is working with leading universities to shape the future of AI and quantum computing American Express",
-      "topics": [
-        "AI",
-        "Quantum"
-      ]
-    },
-    {
-      "source": "Google News: AI",
-      "title": "‘Superintelligence robots’ are best hope to avoid ‘societal collapse,’ Musk says",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNVF4OUI2b3dqRXNfY1AyRWwxVVhlNnpmMUdURVVvcmVKcTZjd2tmYWtqZ0txZldiMzhpeUE1Q1lacV85WmpuZTJURzZkRWtJSzdmVktpU0pMQTBCUHhNSUhUTzhJMEVoSzhDOEc4eEs5OXVMbUVnaUduVGlJTHJObmpyVG80RXVha3YxN1Y4RHRiNmFEYmpRb3NSUjhRUERoY1E?oc=5",
-      "published": "2026-12-07 18:41 UTC",
-      "ts": 1796668890,
-      "summary": "‘Superintelligence robots’ are best hope to avoid ‘societal collapse,’ Musk says Yahoo",
-      "topics": [
-        "AI",
-        "Superintelligence"
-      ]
-    },
-    {
-      "source": "Google News: AI",
-      "title": "The Next Battlefield Is Space: Orbital Warfare - Artificial Intelligence and the Global Competition for Military and Industrial Supremacy",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVlR0bkNQTmRUS2F4UUNQS0FONDhlanEwQk5BUmxCM2F4cS1vRVdwU1gwQWppMWZwM1FiTlNZLVRGdlJ6eE5XTWlQSUh6RDNja09jWUFSbmVtd2Fqdm9vcmwyY3k1VkxmRURBVmItYkpFeVN3SEdZbjU2em5SMVpwR19aZTJLb0FKMU1GRUR5WkJTeHNyTUNTdEd5NFd0YnBZb0ZaeWpKRnBJbDBReUFfazVqcllkVkVMOXY0bFh4VjVleDM0TEgzYlpwbXFnYVh5UERjRDRPRmFlSUIwS2VXeUVnY2JaWmN6LWY2ZnhtbmFsVi1xUXpZd3ZkOGs?oc=5",
-      "published": "2026-12-07 18:40 UTC",
-      "ts": 1796668857,
-      "summary": "The Next Battlefield Is Space: Orbital Warfare - Artificial Intelligence and the Global Competition for Military and Industrial Supremacy https://debuglies.com",
-      "topics": [
-        "AI",
-        "Energy & Space"
-      ]
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWWZzR2RJYmJEWWtCdVBjU194S2lpZU5GV09oWU1JbW4xTTlKSE1QNmU4c3dBMjRtLXR4aGRSNE5RQk11a2ZwdnhROXBQczVTczF3Qmh6X3Y3VjN2LVdaVThfV3V4ZGRqUUstM0k1akRRXzF6Y21QbGY2ZkJDNGlHMVhOdHk3UTFBQnNEemhHWF9raEFPeFc0MGtHZHBTemZlTkZ0dGJMd29QSEc3V1pjcENraDFwVmpWLVA0d19aWGtuVkFHbmROX2pKVXptb3IyOVdnaFRvOXNadFdOdm1FcjlFbGVQTk1heERHbkRQbG42c2llLVRSTUFnbzFNdUhjMWdCX2pYQ0ttWHBHeDhUQw?oc=5",
-      "published": "2026-12-07 17:55 UTC",
-      "ts": 1796666145,
-      "summary": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography The Motley Fool",
-      "topics": [
-        "AI",
-        "Quantum"
-      ]
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Elon Musk Claims Only ‘Superintelligence Robots’ Can Prevent ‘Total Societal Collapse’",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY1p2NFNqSnhkdy1DZEoyUnMxV2ZvVFBndXAxVDkwMW9RenMxZjNTWnlybWJDazdINWxFcVN1eEdEZ05QZlhnVTdpeTV1WGh0Unh3cEtHQVdCMDJhdmhBTXZINk5BdjNMZVFuRVZxVHJsN1B1b2hlbjF4eWRiQmVldk1TVkhkMWM4Wk5LcWVYbDVhdGxDSHdwdTN2OXpuTXV1dkloSWxwU2VzVEU?oc=5",
-      "published": "2026-12-07 17:31 UTC",
-      "ts": 1796664667,
-      "summary": "Elon Musk Claims Only ‘Superintelligence Robots’ Can Prevent ‘Total Societal Collapse’ TheWrap",
-      "topics": [
-        "AI",
-        "Superintelligence"
-      ]
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence”",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaGpBQXdUcm5KV044RDB2Nzl2OUJNanYzT3U0WU1oUXFmZGxMaHcwWEdNdnBWd3FnSjU0YXVDQVJOdG5GbExqUDFndDI0c1dka3pCdFc3dXZ1RnAwRnVmNzRkZTd3ZlE3SVNwWEU0bW1ENjRGdFAyM3BSOVlkT0RCa08wTGgzX3dvVEE5MEhIdTMtQU5YRXp1LUlCMW84TllodWNFWjVTRmVTZ3kyNkZ0MEJaNkVPbXJFTEx1MENhRzdtVURfQjJST2dnaTZ2LV9qV2o5UUZFVDM3ekppYjdEVG5za3ZoQUdSbWhSTGMzNVU?oc=5",
-      "published": "2026-12-07 16:12 UTC",
-      "ts": 1796659975,
-      "summary": "Shopify Soars 9% as Meta Takes Muse AI Agent to Europe in Push for “Personal Superintelligence” TIKR.com",
-      "topics": [
-        "AI",
-        "Superintelligence"
-      ]
-    },
-    {
-      "source": "Google News: Biotech",
-      "title": "Low-dose gene therapy restored some hearing in 8 children and adults born deaf",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVUE2UFlBREtJc180U09IbFpMY0w3UFJrZjhCMUp6UFJxMWQtZkM0cDJOUFlDSnh5amJ0azZrMURHcXNkU2hqNnZyZUdPemhTZm5kY1haTnBjV0dWRGJxS1VpbXdHcWxnTGxCS0wyeXRwWXBMam1QbEFZUDdTODZvU3RsT2owWlJ1cHloc0JzbElmenlIM3FsRXNDc3J0cEY4?oc=5",
-      "published": "2026-12-07 15:02 UTC",
-      "ts": 1796655727,
-      "summary": "Low-dose gene therapy restored some hearing in 8 children and adults born deaf MLQ.ai",
-      "topics": [
-        "AI",
-        "Biotech"
-      ]
-    },
-    {
-      "source": "The Quantum Insider",
-      "title": "Rosatom Plans 2027 Launch for National Quantum Computing Cloud",
-      "link": "https://thequantuminsider.com/2026/12/07/rosatom-plans-2027-launch-for-national-quantum-computing-cloud/",
-      "published": "2026-12-07 12:59 UTC",
-      "ts": 1796648357,
-      "summary": "Insider Brief PRESS RELEASE — Russia’s state nuclear corporation Rosatom plans to launch a national cloud platform in 2027 that would give researchers, students and industry professionals remote access to quantum computing tools, the Russian state news agency TASS reported. Users would be able to take courses and practice on software that emulates a quantum […]",
-      "topics": [
-        "Quantum",
-        "Energy & Space"
-      ]
-    },
-    {
-      "source": "Google News: Longevity",
-      "title": "BioAegis Therapeutics Reports Study Associating Gelsolin Protein with Multigenerational Health, Longevity, and Resilience",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNb010U25tbVlaZjFZNjVoNnZXZmNXMC1Wb0ItdWdzamVvTjE2WE12RTl2RFpBSVF1RzZlN1J4YWN2YTRBZV81YjZHRzkwVGNWbWludVQ3WDc0XzNHYnVKbGNhdkE2bkp4cUdaRHZ6X0h6ZFBxaE81aU5KeUo5RFNadFB3ZjlnTnhtdGoxaFo5clJDNmpIMEkzVmFTenVPX2l1OEtpZGNHYUJlOHRnUWhYTW5IM0FTc3lPQlo4YnFJbG43dFFIdWtyQks1STZUQXU0WHVDLTgzc1pFdUVvNXBOWHhoTmJpNjNqVUlYZVJOS1o1dnpveHlFZGJOQmRLRnlRTmtqaFVLVGRZZ1J6M2hGX0FzRmwxcWNTMVlnZzBR0gGjAkFVX3lxTFBySHhTNTFFdWxOVTQ3YWpoZ1M5MFk2R2tDbERVYU11MlFuU2thZ0ZVRjlST20yZDhZX2VNU0FTSHR3SWc2ZWMwNEJkbWdvTGtrZTRYaHd0Q0h6WXlrSkotVUZrWmhWNUl1THdfWjk0UU1WZzkyVEwxemU2TTRJMHRwY251WUNvZHdoM0kwMXVVeUNZVm9jQlRvb3VZaEllbV9aRmVnZVZ6M2dkTW9ablQ5alZEZDVNMERWRk9ESWdXQXZQYUhEV01VYWd2UkxpMzN4eFgzbm1iS2c0NFE1OGROSzlyMkJBQmNXbE1uSXl1QkhvSUdjUDZrR2tOTlJheVFiUFloMUNaRGlfaV9rX0J0SGNuMTFJQTBHdktWaWhVRUxOUQ?oc=5",
-      "published": "2026-12-07 12:42 UTC",
-      "ts": 1796647330,
-      "summary": "BioAegis Therapeutics Reports Study Associating Gelsolin Protein with Multigenerational Health, Longevity, and Resilience The Manila Times",
-      "topics": [
-        "Biotech",
-        "Longevity"
-      ]
-    },
-    {
-      "source": "Google News: Biotech",
-      "title": "Portal Biotech appoints senior AI and pharma figures to board",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZTNtazUxNWE1amUzNjZHWnh4ZHZSb2FjbmNZWXJmSG0zUjhsNW9vV3hyRENhQlZvOElydGoxR1JFcTdDeWJEYlBrUTRTX3gzY1FXQ1ZsMzE3X0MwRFQxVnktckZwUUdCbGJtbmR0ei1ER0piOFBxTXBuQWx5enl1N2tVLXNKcVVsZGVzYjhmR2xUMk8xeWh1R0lQQVY1WWc?oc=5",
-      "published": "2026-12-07 12:41 UTC",
-      "ts": 1796647308,
-      "summary": "Portal Biotech appoints senior AI and pharma figures to board Pharmafile",
-      "topics": [
-        "AI",
-        "Biotech"
-      ]
-    },
-    {
-      "source": "Google News: Longevity",
-      "title": "Bhutan Longevity Biotech Hub Fizzles Out",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaV9OUlFNY19xZlV4OEx1TzRjMlRhdWJmUk43MUpJMl8yRjJxT3RMNTRoYnFPbHdLZVlVb3R4TFFCU2laOWdrLTlsT1hPdzYxMFJTN1dLa1loQ3NiUkdObldUVW1TZnRvNDU5Qklsd1BWdlBnYTJad1Q5OUVHVi1SVVozT0QwSjhoRFhiXw?oc=5",
-      "published": "2026-12-07 12:18 UTC",
-      "ts": 1796645880,
-      "summary": "Bhutan Longevity Biotech Hub Fizzles Out Wisevoter",
-      "topics": [
-        "Biotech",
-        "Longevity"
-      ]
-    },
-    {
-      "source": "Google News: Longevity",
-      "title": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdHNRd3BzR2p0bF9FdnVscTBWWTZBMV94b2llX0hRRkFuRjA2WTk1b1lNZXA3RWVEZ3FiTm1hZXFvRTF4RTM2M251dFZ0Y3hFMHlrXzB2MUJLTFctbjEyZDBZWlUyYzJmcEhjV0h1R2trWmhmLWNsX3RhdmZuRjg4NzFmWW5PcHRBdW5rY0U2XzNGZU1DRTRHRVV1MVMzU0hnMGxxRlJWMmxmN3VfbjN2b0hQWXhDczZrT092cjZSaFpLLXMz?oc=5",
-      "published": "2026-12-07 12:13 UTC",
-      "ts": 1796645591,
-      "summary": "Anti-aging pill moves closer as AI cuts 160 years of lab work to weeks: Harvard geneticist Anadolu Ajansı",
-      "topics": [
-        "AI",
-        "Longevity"
-      ]
-    },
-    {
-      "source": "Google News: Biotech",
-      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU09uS1BsSTk5Y2tHYmhycVZQZ0t0d2M0RDZlSXBhMUk3VmVEdzN4QmdBTWxCeWJ3OTZSTHJmSjlQeWN4cU1wZTN6aUxTNGpiZ0h1Z09TN2dVcHNHb3VaRU1tNmFxV2tZZ0sxRk84SUV1THNQTDh1TVFmZkJkQjA1VUo4YnNuUWNmM0tiellZMnJDdF9JdjhqLTBTRkpHa3dXZWd3Y1BlU1BDcHN4VlBjdDRHcU5YakFCNzhGbTJTWnpfeDAxaC1BUl9SVzZfc2dv?oc=5",
-      "published": "2026-12-07 12:04 UTC",
-      "ts": 1796645084,
-      "summary": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident The Decoder",
-      "topics": [
-        "AI",
-        "Biotech"
-      ]
-    },
-    {
-      "source": "Google News: Longevity",
-      "title": "AI and digital twins could unlock a new era of personalised healthcare, Dubai longevity expert says",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUstbXlaSHlyeFZmSVZsVG5IeFZTOFJ4RGd6bWxXNTBkRDNiTzQ1LWRPRjF0R3B0bExtOTkxUEptcTZRVnF3UDRoUlNFUE5JZU1SRmVaMXBkQl9wMDdtbFJqd0lyZnlVUVppNmltWHZEWHpGQWxSZEJfcW4zeXhhUGVTUEpKdUxpU0U1ZFo5UWYwM1NHb3JseVFNMk1fSy0zM2MyVG9XS2JodnhoSzFLeFExQTd1OTZXZjBHZkJONGVyajhLSExucEhhQjRob0F6QmdzUDk0dEZZc1RMRDl2blc1ZjY?oc=5",
-      "published": "2026-12-07 11:01 UTC",
-      "ts": 1796641312,
-      "summary": "AI and digital twins could unlock a new era of personalised healthcare, Dubai longevity expert says Arabian Business",
-      "topics": [
-        "AI",
-        "Longevity"
-      ]
-    },
-    {
-      "source": "Google News: Biotech",
-      "title": "Major AI cyber or biotech incident 'a matter of time,' UAE tech chief warns",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGlXUTlHNzkydk9WZGpEd3hQV05qcHMtek1nVWM0SFZTdkFWQXAyRVlxS2dOU3J3YW9OMVlqVHZ4X3R6VTJ0dC1CR3VTR2FSSFJTRHIxM2U2SlJ3MTFYWU5jaG90blhXMFJqVkV6SlR2c3ZMNnlEMlNteUFvWnd3aTJPNTAyUzdnOEVXT2J5WGR2bFZ1SWRuRU84N3F1dkNSM3VXRXFSek4zYnFkX2c?oc=5",
-      "published": "2026-12-07 07:56 UTC",
-      "ts": 1796630212,
-      "summary": "Major AI cyber or biotech incident 'a matter of time,' UAE tech chief warns Anadolu Ajansı",
-      "topics": [
-        "AI",
-        "Biotech"
-      ]
-    },
-    {
-      "source": "NextBigFuture",
-      "title": "The Factory Line Has Stopped. What will Groktimus AI Do in the Blink of an Eye?",
-      "link": "https://www.nextbigfuture.com/2026/12/the-factory-line-has-stopped-what-will-groktimus-ai-do-in-the-blink-of-an-eye.html",
-      "published": "2026-12-06 23:07 UTC",
-      "ts": 1796598446,
-      "summary": "A weld cell faults. The factory line freezes. Parts pile up behind it, and in a modern factory every minute of downtime costs money, millions of dollars an hour. Now watch the next 100 milliseconds. A new kind of AI system, like SpaceX working with Tesla, reacts in about 0.1 seconds, as fast as full ... Read more",
-      "topics": [
-        "AI",
-        "Energy & Space"
-      ]
-    },
-    {
-      "source": "Google News: Longevity",
-      "title": "Top 100 Hair Trends in 2026: From Longevity Hair Serums to AI-Powered Hair Straighteners",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ERDY0cU1ZODZ3Z2NEUWZ5czlNOV9rLW1PLWFBLTA4MndLUjJTN2ZXRFFQS1dLZDVfSW9vTnpXTjlRXzdkX2hneGw5enMtcEVrUU1jTDRsUmZyQVdhQldZcDdib2s?oc=5",
-      "published": "2026-12-06 22:17 UTC",
-      "ts": 1796595459,
-      "summary": "Top 100 Hair Trends in 2026: From Longevity Hair Serums to AI-Powered Hair Straighteners Trend Hunter",
-      "topics": [
-        "AI",
-        "Longevity"
-      ]
-    },
-    {
-      "source": "Google News: Biotech",
-      "title": "University of Tulsa partnership brings Biotech startup, hands-on research opportunities to campus",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0FONzFpbkpSZnRTQUZHd05sZ0lPTHFxUnZOV2I3aUg1RHhLTERaWV8tZmpFWkVsQXBwVEsxY3JUcU1IZXZnNWNST1B3R180LTg0ZHhORDFHdVpyeTl2aXpLYnA2V3o4QWFTR211eWxDMlItZjNlclFlNVl1V01GRlhwY0Jzd1F6Yk44ODBOYWJuclhUUTdN?oc=5",
-      "published": "2026-12-08 00:03 UTC",
-      "ts": 1796688190,
-      "summary": "University of Tulsa partnership brings Biotech startup, hands-on research opportunities to campus News On 6",
+      "source": "STAT News",
+      "title": "STAT+: French biotech Inventina says data on closely watched MASH treatment ‘cannot be reliably interpreted’",
+      "link": "https://www.statnews.com/2026/12/08/inventina-mash-lanifibranor-clnical-trial-failure/?utm_campaign=rss",
+      "published": "2026-12-08 22:12 UTC",
+      "ts": 1796767965,
+      "summary": "The biotech Inventiva said data from a closely watched trial of its liver disease drug “cannot be reliably interpreted,” throwing its plans for the medicine into disarray.",
       "topics": [
         "Biotech"
       ]
     },
     {
-      "source": "Google News: Longevity",
-      "title": "🧬 Longevity Concierge Intelligence Systems Market Hits New High | Major Giants InsideTracker , Lifeforce , Biograph",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPalZwX0NzdVM3N2xJUlNpVFdsOXJkLUZObXFyc01yaHFwQk5TaWFTaGl1Q095RmtWeVB2SHdMNHZBSXdSWjg5X0RDTmkwX0Q0bFlEN08tMlJ5b2l5TW1sdnVLakRRdGVrWndQcEhfRUpjTjdfOUdFbWl3NnJaMUQ0dnRhZkkyS3ZMakhCZTR6bUs5SEx0aDFR?oc=5",
-      "published": "2026-12-07 23:31 UTC",
-      "ts": 1796686280,
-      "summary": "🧬 Longevity Concierge Intelligence Systems Market Hits New High | Major Giants InsideTracker , Lifeforce , Biograph openPR.com",
+      "source": "The Verge AI",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "published": "2026-12-08 21:31 UTC",
+      "ts": 1796765460,
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
       "topics": [
-        "Longevity"
+        "AI"
       ]
     },
     {
-      "source": "NextBigFuture",
-      "title": "Super VC Steve Jurvetson Thinks Long Term and About Real Innovation",
-      "link": "https://www.nextbigfuture.com/2026/12/super-vc-steve-jurvetson-thinks-long-term-and-about-real-innovation.html",
-      "published": "2026-12-07 23:30 UTC",
-      "ts": 1796686204,
-      "summary": "Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time. One of Elon Musk’s closest friends and longtime confidants, he has served on SpaceX’s board since 2009 and sat on Tesla’s board from 2009 to 2020, witnessing their transformation from ambitious startups into global giants. ... Read more",
+      "source": "Google News: AI",
+      "title": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTdKV01qQ2ZTS2t0NURMRXpJTHBadVdqZmdQM09zaDdpUklfS0JtT3JiOGhWUlhzdTlTaUl5Q19KZ1k2RmtVQWZNTHZRT0FxVlRIbEtXTlV1VU9XaWdaRFVnQkUtX2VMdWEyaWVCLUNDaFJ5bEc1VVlnSXhZMTFsalZoNVNCcGlrN2Y4dkRQUEVqR0t2SGpTeTZ5R1MzT1FWeVVfQm1JMzd4cHdkQ1VMd2xSNGtPUTZaNUxhX3VyczBlQQ?oc=5",
+      "published": "2026-12-08 21:24 UTC",
+      "ts": 1796765099,
+      "summary": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines UC San Diego Today",
       "topics": [
-        "Energy & Space"
+        "AI"
       ]
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "published": "2026-12-07 23:21 UTC",
-      "ts": 1796685694,
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "source": "Google News: AI",
+      "title": "Microsoft: Artificial intelligence, if left unchecked, could cause problems as early as next year",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbE91WFlJTnRBT2hCN183NGh4RkREclFEa2ZfN293bzQ4VHlwZTRrR0h2M2NMX2dlZ0FUdU14UzczeFVmNDlyYzFXaVo5bXVDOTJFYkxIc2VzT3B4TWx5TEtMeXJrRDZNNmxaZWJad3pma3k1Uk5EbXBZM0FTS2hJV296UVkxN0pGZTJ3dDNROTNCTGstcGxZdDNGblV2ejZBbk9zVGoxWExvRGcxWVVNZTV4NWY1cGtSeUxfYjk2NHdKNm5pd1B0NW9XVXc1ZzcwZ3JnYTgtYW94Z9IBzgFBVV95cUxOVlJWZExOWFlyUGg4VUFZdy02eV8zZ0lVRnppcTFIZTBaQnZQekVCU0dpeF9yclhjTXRlclN5NXN3VHNZa29ESUFnMkI3WldGOWVUaU0wQUJFQjZZZW43YmMwSjhNUUk1TnlSRHpHRUpRa1NGQTNlSFlvc0dTQThEZExERm9qVDNhNGF4c0N2a1JZYjJyYkNZLUlCRklUTENzMnV2aENpZnQxSVZuMXlmME9FemZoand0T1BxVy11ZGZ1eTNzTHFpS1ZWalkydw?oc=5",
+      "published": "2026-12-08 21:15 UTC",
+      "ts": 1796764528,
+      "summary": "Microsoft: Artificial intelligence, if left unchecked, could cause problems as early as next year vijesti.me",
       "topics": [
         "AI"
       ]
     },
     {
       "source": "TechCrunch AI",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "published": "2026-12-07 21:23 UTC",
-      "ts": 1796678615,
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "topics": [
-        "AI"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "published": "2026-12-07 20:00 UTC",
-      "ts": 1796673600,
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "published": "2026-12-08 20:32 UTC",
+      "ts": 1796761933,
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
       "topics": [
         "AI"
       ]
     },
     {
       "source": "STAT News",
-      "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
-      "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-      "published": "2026-12-07 19:44 UTC",
-      "ts": 1796672675,
-      "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+      "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
+      "link": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss",
+      "published": "2026-12-08 20:14 UTC",
+      "ts": 1796760861,
+      "summary": "Why Sweden thinks the U.K.'s deal on drug prices with the U.S. could backfire.",
       "topics": [
         "Biotech"
       ]
     },
     {
-      "source": "MIT Technology Review",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "published": "2026-12-07 18:28 UTC",
-      "ts": 1796668101,
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+      "source": "TechCrunch AI",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "published": "2026-12-08 20:08 UTC",
+      "ts": 1796760526,
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "published": "2026-12-08 19:45 UTC",
+      "ts": 1796759107,
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
       "topics": [
         "AI"
       ]
     },
     {
       "source": "The Verge AI",
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "published": "2026-12-07 18:26 UTC",
-      "ts": 1796667972,
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
-      "topics": [
-        "AI"
-      ]
-    },
-    {
-      "source": "The Quantum Insider",
-      "title": "Inside Texas A&M’s Quantum Revolution",
-      "link": "https://thequantuminsider.com/2026/12/07/inside-texas-ams-quantum-revolution/",
-      "published": "2026-12-07 17:28 UTC",
-      "ts": 1796664494,
-      "summary": "Insider Brief PRESS RELEASE — A technological race is underway — and Texas A&M University aims to put Texas and the nation at its forefront. Across the globe, scientists and engineers are racing to transform a once-theoretical frontier into technologies that could redefine how we compute, communicate, secure information and even understand the universe itself. […]",
-      "topics": [
-        "Quantum"
-      ]
-    },
-    {
-      "source": "The Quantum Insider",
-      "title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
-      "link": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
-      "published": "2026-12-07 16:02 UTC",
-      "ts": 1796659335,
-      "summary": "Insider Brief PRESS RELEASE — Korea Quantum Computing Co., Ltd. (“KQC Korea”), a wholly owned subsidiary of KQC Quantum, Inc. (“KQC”), which helps enterprises adopt quantum computing and quantum-safe security, today announced that it has signed a non-binding memorandum of understanding (“MOU”) with KEPCO KDN, the energy information and communications technology (“ICT”) subsidiary of Korea […]",
-      "topics": [
-        "Quantum"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "published": "2026-12-07 15:47 UTC",
-      "ts": 1796658453,
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "published": "2026-12-08 19:40 UTC",
+      "ts": 1796758846,
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
       "topics": [
         "AI"
       ]
     },
     {
       "source": "STAT News",
-      "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
-      "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
-      "published": "2026-12-07 15:07 UTC",
-      "ts": 1796656070,
-      "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
+      "title": "STAT+: Wyden memo lays out health care goals and cautions against compromising with GOP",
+      "link": "https://www.statnews.com/2026/12/08/democrats-health-care-ron-wyden-memo-drug-prices-aca-subsidies-medicare/?utm_campaign=rss",
+      "published": "2026-12-08 18:29 UTC",
+      "ts": 1796754559,
+      "summary": "Oregon Sen. Ron Wyden wants Democrats to lower drug costs, restore ACA subsidies and expand Medicare benefits.",
       "topics": [
         "Biotech"
       ]
     },
     {
-      "source": "The Quantum Insider",
-      "title": "Pasqal Integrates Quantum Processors into qBraid Platform",
-      "link": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
-      "published": "2026-12-07 15:02 UTC",
-      "ts": 1796655724,
-      "summary": "Insider Brief PRESS RELEASE — Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, and qBraid, a cloud platform for quantum software development, today announced the integration of Pasqal’s quantum processing units (QPUs) and emulators into the qBraid platform. The integration enables qBraid’s community of more than 35,000 developers across over 100 countries and […]",
-      "topics": [
-        "Quantum"
-      ]
-    },
-    {
-      "source": "The Quantum Insider",
-      "title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing",
-      "link": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling/",
-      "published": "2026-12-07 14:49 UTC",
-      "ts": 1796654970,
-      "summary": "Insider Brief PRESS RELEASE — Photonic Inc., a leader in distributed quantum computing, today announced it is working with Maybell Quantum, the quantum infrastructure company, to build a new approach to distributed cooling for distributed quantum computing systems. Maybell is bringing its ColdCloud® cryogenic technology to Photonic’s modular architecture, laying the groundwork for scalable quantum […]",
-      "topics": [
-        "Quantum"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "published": "2026-12-07 14:09 UTC",
-      "ts": 1796652555,
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "topics": [
-        "Energy & Space"
-      ]
-    },
-    {
-      "source": "The Quantum Insider",
-      "title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
-      "link": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
-      "published": "2026-12-07 14:05 UTC",
-      "ts": 1796652300,
-      "summary": "Insider Brief PRESS RELEASE — Nord Quantique, a Canadian leader in quantum computing, today announced the second close of its Series A financing round, bringing the round size to US$64 million. The round includes a previously announced US$30 million initial close. Combined with non-dilutive funding from the Canadian Quantum Champions Program and DARPA’s Quantum Benchmarking […]",
-      "topics": [
-        "Quantum"
-      ]
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "published": "2026-12-07 13:10 UTC",
-      "ts": 1796649000,
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
-      "topics": [
-        "AI"
-      ]
-    },
-    {
       "source": "The Verge AI",
-      "title": "Welcome to the age of AI paranoia",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "published": "2026-12-07 12:30 UTC",
-      "ts": 1796646600,
-      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "published": "2026-12-08 18:21 UTC",
+      "ts": 1796754080,
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
       "topics": [
         "AI"
       ]
     },
     {
       "source": "Hacker News Best",
-      "title": "Tesla and SpaceX end talks over merger",
-      "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-      "published": "2026-12-07 12:12 UTC",
-      "ts": 1796645530,
-      "summary": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5... Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 294 # Comments: 471",
-      "topics": [
-        "Energy & Space"
-      ]
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "published": "2026-12-07 11:21 UTC",
-      "ts": 1796642468,
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "published": "2026-12-08 18:09 UTC",
+      "ts": 1796753367,
+      "summary": "Article URL: https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380 Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 520 # Comments: 261",
       "topics": [
         "AI"
       ]
     },
     {
-      "source": "ScienceDaily Tech",
-      "title": "Stretching diamonds unlocks a hidden quantum power",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-      "published": "2026-12-07 09:43 UTC",
-      "ts": 1796636610,
-      "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+      "source": "Singularity Hub",
+      "title": "Scientists Fuse Living Brain Cells With Electronics to Build a New Kind of Computer",
+      "link": "https://singularityhub.com/2026/12/08/scientists-fuse-living-brain-cells-with-electronics-to-build-a-new-kind-of-computer/",
+      "published": "2026-12-08 18:05 UTC",
+      "ts": 1796753115,
+      "summary": "The device could shed light on the brain’s inner workings and inspire a new generation of energy-efficient AI chips. The post Scientists Fuse Living Brain Cells With Electronics to Build a New Kind of Computer appeared first on SingularityHub .",
       "topics": [
-        "Quantum"
+        "AI"
       ]
     },
     {
-      "source": "STAT News",
-      "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-      "link": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-      "published": "2026-12-07 09:30 UTC",
-      "ts": 1796635800,
-      "summary": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.",
+      "source": "TechCrunch AI",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "published": "2026-12-08 18:04 UTC",
+      "ts": 1796753042,
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published": "2026-12-08 18:00 UTC",
+      "ts": 1796752800,
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "published": "2026-12-08 18:00 UTC",
+      "ts": 1796752800,
+      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
+      "topics": [
+        "AI"
+      ]
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "published": "2026-12-08 18:00 UTC",
+      "ts": 1796752800,
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "topics": [
         "AI"
       ]
     },
     {
       "source": "STAT News",
-      "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
-      "link": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
-      "published": "2026-12-07 09:30 UTC",
-      "ts": 1796635800,
-      "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
+      "title": "STAT+: New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
+      "link": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss",
+      "published": "2026-12-08 17:56 UTC",
+      "ts": 1796752573,
+      "summary": "Federal officials have quietly remade the Advisory Commission on Childhood Vaccines, restacking it with new members with vaccine-skeptical viewpoints.",
       "topics": [
         "Biotech"
       ]
     },
     {
       "source": "NextBigFuture",
-      "title": "Sam Altman – How Fast can People Absorb the Breakthroughs of AI",
-      "link": "https://www.nextbigfuture.com/2026/12/sam-altman-how-fast-can-people-absorb-the-breakthroughs-of-ai.html",
-      "published": "2026-12-06 23:23 UTC",
-      "ts": 1796599423,
-      "summary": "AI has started breaking things before we have replacements ready. Encryption is the first case. The leading labs are now asking for limits on themselves. • Encryption. On December 2, 2026, the NSA said frontier AI companies disclosed discoveries that affect the security of some cryptography in use today. The same day, Amazon, Anthropic, Apple, ... Read more",
-      "topics": [
-        "AI"
-      ]
-    },
-    {
-      "source": "ScienceDaily Tech",
-      "title": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
-      "published": "2026-12-06 22:57 UTC",
-      "ts": 1796597843,
-      "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain confined because their waves interfere with and cancel one another out. Previously demonstrated with light, this extraordinary phenomenon could unlock powerful new ways to manipulate electrons.",
-      "topics": [
-        "Quantum"
-      ]
-    },
-    {
-      "source": "Hacker News Best",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "link": "https://twitter.com/game00dev/status/2129709935953076495",
-      "published": "2026-12-06 22:53 UTC",
-      "ts": 1796597589,
-      "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 571 # Comments: 162",
-      "topics": [
-        "AI"
-      ]
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "published": "2026-12-06 21:42 UTC",
-      "ts": 1796593369,
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "topics": [
-        "AI"
-      ]
-    },
-    {
-      "source": "ScienceDaily Tech",
-      "title": "Astronomers are running out of time to study a bizarre giant planet",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
-      "published": "2026-12-06 21:13 UTC",
-      "ts": 1796591631,
-      "summary": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
+      "title": "SpaceX 8 Money Machines Makes $SPCX Pricing Model",
+      "link": "https://www.nextbigfuture.com/2026/12/spacex-8-money-machines-makes-spcx-pricing-model.html",
+      "published": "2026-12-08 17:33 UTC",
+      "ts": 1796751215,
+      "summary": "A live analysis of the revenue and profits that $SPCX will have in 2027 and beyond with James of Investanswers and Brian Wang of Nextbigfuture. KALSHI (SPONSOR) Trade on yes-or-no questions about the future, like “Tesla Optimus on sale before 2028?” Sign up: https://kalshi.com/r/nextbigfuture Code: NextBigFuture Offer: $50 bonus when you deposit $26. This video ... Read more",
       "topics": [
         "Energy & Space"
       ]
     },
     {
       "source": "Hacker News Best",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "published": "2026-12-06 20:29 UTC",
-      "ts": 1796588953,
-      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 471 # Comments: 487",
+      "title": "Nano Banana 3",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "published": "2026-12-08 17:03 UTC",
+      "ts": 1796749435,
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 683 # Comments: 349",
       "topics": [
         "AI"
       ]
     },
     {
-      "source": "Hacker News Best",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "published": "2026-12-06 20:21 UTC",
-      "ts": 1796588496,
-      "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 739 # Comments: 413",
+      "source": "Lifespan.io",
+      "title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+      "link": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+      "published": "2026-12-08 17:00 UTC",
+      "ts": 1796749252,
+      "summary": "A few years after leaving the University of Washington, Dr. Matt Kaeberlein remains a towering figure in geroscience. Best known for co-founding the Dog Aging Project, he is still passionate about companion animal longevity, for the sake of […]",
+      "topics": [
+        "Longevity"
+      ]
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "published": "2026-12-08 17:00 UTC",
+      "ts": 1796749238,
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
       "topics": [
         "AI"
       ]
     },
     {
       "source": "The Verge AI",
-      "title": "Apple could build an App Store for AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "published": "2026-12-06 19:11 UTC",
-      "ts": 1796584319,
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "published": "2026-12-08 17:00 UTC",
+      "ts": 1796749200,
+      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
       "topics": [
         "AI"
       ]
     },
     {
-      "source": "The Verge AI",
-      "title": "YouTube is demonetizing AI music",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "published": "2026-12-06 16:21 UTC",
-      "ts": 1796574075,
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "source": "NextBigFuture",
+      "title": "How to Change How We Teach Math After AI",
+      "link": "https://www.nextbigfuture.com/2026/12/how-to-change-how-we-teach-math-after-ai.html",
+      "published": "2026-12-08 16:19 UTC",
+      "ts": 1796746775,
+      "summary": "Is there a new geometric idea in the recent discoveries by AI ? BTW: My father was a professor of mathematics. He had spent the last two decades of his life working on a new text book to change how math should be taught where the silos of math would be unified and mixed together. ... Read more",
       "topics": [
         "AI"
+      ]
+    },
+    {
+      "source": "STAT News",
+      "title": "STAT+: Treeline Biosciences, biotech’s silent unicorn, speaks at last",
+      "link": "https://www.statnews.com/2026/12/08/treeline-biosciences-cancer-biotech-merger-interview/?utm_campaign=rss",
+      "published": "2026-12-08 14:52 UTC",
+      "ts": 1796741579,
+      "summary": "For years, Treeline Biosciences has been biotech’s silent startup. Now its co-founders have plenty to say.",
+      "topics": [
+        "Biotech"
       ]
     },
     {
       "source": "Hacker News Best",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "published": "2026-12-06 16:04 UTC",
-      "ts": 1796573081,
-      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 971 # Comments: 339",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "published": "2026-12-08 14:48 UTC",
+      "ts": 1796741333,
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 532 # Comments: 394",
       "topics": [
         "AI"
       ]
